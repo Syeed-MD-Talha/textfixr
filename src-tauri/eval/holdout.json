@@ -1,0 +1,195 @@
+[
+ {
+  "id": "h-should",
+  "text": "You should of told me earlier.",
+  "require": [
+   [
+    "should have told",
+    "should've told"
+   ]
+  ],
+  "forbid": [
+   "should of"
+  ]
+ },
+ {
+  "id": "h-loose",
+  "text": "I dont want to loose this chance.",
+  "require": [
+   [
+    "lose this chance"
+   ],
+   [
+    "don't",
+    "do not"
+   ]
+  ]
+ },
+ {
+  "id": "h-children",
+  "text": "My childrens are playing in the garden.",
+  "require": [
+   [
+    "my children are"
+   ]
+  ],
+  "forbid": [
+   "childrens"
+  ]
+ },
+ {
+  "id": "h-advice",
+  "text": "Can you give me an advice about this?",
+  "require": [
+   [
+    "some advice",
+    "give me advice",
+    "a piece of advice",
+    "any advice"
+   ]
+  ],
+  "forbid": [
+   "an advice"
+  ]
+ },
+ {
+  "id": "h-then",
+  "text": "This phone is more better then my old one.",
+  "require": [
+   [
+    "better than"
+   ]
+  ],
+  "forbid": [
+   "more better",
+   "then my"
+  ]
+ },
+ {
+  "id": "h-went",
+  "text": "Yesterday I go to the market and buyed some vegetables.",
+  "require": [
+   [
+    "went to the market"
+   ],
+   [
+    "bought"
+   ]
+  ],
+  "forbid": [
+   "buyed"
+  ]
+ },
+ {
+  "id": "h-each",
+  "text": "Each of the students have a laptop.",
+  "require": [
+   [
+    "each of the students has"
+   ]
+  ]
+ },
+ {
+  "id": "h-definately",
+  "text": "I will definately come to your wedding.",
+  "require": [
+   [
+    "definitely"
+   ]
+  ],
+  "preserve": [
+   "wedding"
+  ]
+ },
+ {
+  "id": "h-reply",
+  "text": "Sorry for late reply, i was busy whole day.",
+  "require": [
+   [
+    "for the late reply",
+    "for my late reply",
+    "for replying late"
+   ],
+   [
+    "the whole day",
+    "all day"
+   ]
+  ]
+ },
+ {
+  "id": "h-discuss",
+  "text": "We need to discuss about the budget tomorrow @Rahim",
+  "require": [
+   [
+    "discuss the budget"
+   ]
+  ],
+  "forbid": [
+   "discuss about"
+  ],
+  "preserve": [
+   "@Rahim"
+  ]
+ },
+ {
+  "id": "h-weather",
+  "text": "The wheather is so nice today, lets go outside!",
+  "require": [
+   [
+    "weather"
+   ],
+   [
+    "let's"
+   ]
+  ]
+ },
+ {
+  "id": "h-suggest",
+  "text": "She suggested me to take a break.",
+  "require": [
+   [
+    "suggested that i take",
+    "suggested i take",
+    "suggested taking",
+    "suggested that i should take",
+    "suggested i should take",
+    "advised me to take",
+    "told me to take"
+   ]
+  ],
+  "forbid": [
+   "suggested me"
+  ]
+ },
+ {
+  "id": "hc-meet",
+  "text": "Great, see you at the meeting at 10.",
+  "clean": true
+ },
+ {
+  "id": "hc-lunch",
+  "text": "omg that was the best lunch ever 😂",
+  "clean": true,
+  "preserve": [
+   "😂"
+  ]
+ },
+ {
+  "id": "hc-pr",
+  "text": "I pushed the fix to main, can you review PR #42?",
+  "clean": true,
+  "preserve": [
+   "#42"
+  ]
+ },
+ {
+  "id": "hc-short",
+  "text": "sounds good",
+  "clean": true
+ },
+ {
+  "id": "hc-question",
+  "text": "Have you had a chance to look at the draft?",
+  "clean": true
+ }
+]

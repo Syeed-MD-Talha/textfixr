@@ -1,0 +1,114 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4fcfe;
+  --bg-alt: #ebf8fc;
+  --bg-sunken: #e2f4f9;
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-solid: #ffffff;
+  --fg: #0c2a36;
+  --muted: #5b7b88;
+  --border: #d3ecf3;
+  --border-strong: #b9dfe9;
+  --accent: #0891b2;
+  --accent-2: #22d3ee;
+  --accent-soft: #dcf6fc;
+  --accent-fg: #ffffff;
+  --grad: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 55%, #0284c7 100%);
+  --sky: linear-gradient(180deg, #d9f6fd 0%, #eefbfe 45%, #f8fdff 100%);
+  --ok: #0f8a5f;
+  --ok-soft: #d7f7ea;
+  --warn: #b45309;
+  --warn-soft: #fff1d6;
+  --err: #dc2626;
+  --err-soft: #fee2e2;
+  --keep: #6d28d9;
+  --keep-bg: #ede9fe;
+  --hover: #e8f9fd;
+  --del-bg: #fee2e2;
+  --del-fg: #b91c1c;
+  --ins-bg: #d5f7ea;
+  --ins-fg: #0b6b4a;
+  --glow: rgba(14, 165, 233, 0.35);
+  --shadow-sm: 0 1px 2px rgba(8, 80, 110, 0.06), 0 1px 1px rgba(8, 80, 110, 0.04);
+  --shadow: 0 14px 40px rgba(8, 80, 110, 0.20), 0 2px 8px rgba(8, 80, 110, 0.10);
+  --radius: 14px;
+  font-family: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #071a24;
+    --bg-alt: #0a2230;
+    --bg-sunken: #061620;
+    --surface: rgba(14, 40, 54, 0.78);
+    --surface-solid: #0e2836;
+    --fg: #e3f6fb;
+    --muted: #8db3c1;
+    --border: #1b4252;
+    --border-strong: #255566;
+    --accent: #38d6f5;
+    --accent-2: #7dd3fc;
+    --accent-soft: #0d3a4a;
+    --sky: linear-gradient(180deg, #08202d 0%, #0a2633 50%, #071a24 100%);
+    --ok: #4ade9a;
+    --ok-soft: #0f3527;
+    --warn: #fbbf24;
+    --warn-soft: #3b2c0c;
+    --err: #f87171;
+    --err-soft: #451a1a;
+    --keep: #c4b5fd;
+    --keep-bg: #2e2457;
+    --hover: #103444;
+    --del-bg: #4c1d1d;
+    --del-fg: #fca5a5;
+    --ins-bg: #0f3b2b;
+    --ins-fg: #86efac;
+    --glow: rgba(56, 214, 245, 0.35);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow: 0 14px 40px rgba(0, 0, 0, 0.6), 0 2px 8px rgba(0, 0, 0, 0.4);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; color: var(--fg); }
+body { overflow: hidden; user-select: none; -webkit-user-select: none; }
+body.settings { background: var(--sky); overflow: hidden; user-select: text; }
+body.popup, body.fixbutton, body.toast { background: transparent; }
+
+button {
+  font: inherit; font-weight: 500; color: inherit; cursor: pointer;
+  border: 1px solid var(--border-strong); background: var(--surface-solid);
+  padding: 6px 14px; border-radius: 8px; box-shadow: var(--shadow-sm);
+  transition: border-color .12s, background .12s, filter .12s, transform .06s;
+}
+button:hover { border-color: var(--accent); }
+button:active { transform: translateY(1px); }
+button.primary { background: var(--grad); color: #fff; border-color: transparent; box-shadow: 0 4px 14px var(--glow); }
+button.primary:hover { filter: brightness(1.08); }
+button.danger { color: var(--err); }
+button.danger:hover { border-color: var(--err); background: var(--err-soft); }
+button.ghost { background: transparent; border-color: transparent; box-shadow: none; }
+button:disabled { opacity: 0.5; cursor: default; transform: none; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+input, select, textarea {
+  font: inherit; color: var(--fg); background: var(--surface-solid);
+  border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 10px;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb, var(--accent) 60%, transparent); outline-offset: -1px; border-color: var(--accent); }
+a { color: var(--accent); }
+
+/* Toggle switch for checkboxes */
+input[type="checkbox"].switch {
+  appearance: none; -webkit-appearance: none; flex: none;
+  width: 38px; height: 22px; padding: 0; border-radius: 999px; border: none;
+  background: var(--border-strong); position: relative; cursor: pointer; transition: background .15s;
+}
+input[type="checkbox"].switch::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform .15s;
+}
+input[type="checkbox"].switch:checked { background: var(--grad); }
+input[type="checkbox"].switch:checked::after { transform: translateX(16px); }
+input[type="radio"], input[type="checkbox"]:not(.switch) { accent-color: var(--accent); width: 16px; height: 16px; }
+input[type="range"] { accent-color: var(--accent); padding: 0; border: none; background: transparent; }

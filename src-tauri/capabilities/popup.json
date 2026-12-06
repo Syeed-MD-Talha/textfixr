@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "popup",
+  "description": "Capability for the popup window(s)",
+  "windows": ["popup"],
+  "permissions": ["core:default"]
+}

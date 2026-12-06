@@ -1,0 +1,382 @@
+[
+ {
+  "id": "dont",
+  "text": "she dont like apples",
+  "require": [
+   [
+    "doesn't",
+    "does not"
+   ]
+  ],
+  "forbid": [
+   "dont"
+  ]
+ },
+ {
+  "id": "talha",
+  "text": "Hi my nume is Talha. I'm now 27 year olde.",
+  "require": [
+   [
+    "my name is"
+   ],
+   [
+    "27 years old"
+   ]
+  ],
+  "forbid": [
+   "nume",
+   "olde"
+  ],
+  "preserve": [
+   "Talha"
+  ]
+ },
+ {
+  "id": "rice",
+  "text": "i eating rice and what abouts you guys, what are you doning now?",
+  "require": [
+   [
+    "i'm eating",
+    "i am eating"
+   ],
+   [
+    "what about you"
+   ],
+   [
+    "doing"
+   ]
+  ],
+  "forbid": [
+   "abouts",
+   "doning"
+  ],
+  "preserve": [
+   "guys"
+  ]
+ },
+ {
+  "id": "goes",
+  "text": "I goes to office every day.",
+  "require": [
+   [
+    "i go"
+   ]
+  ],
+  "forbid": [
+   "i goes"
+  ]
+ },
+ {
+  "id": "cat",
+  "text": "He have two cat",
+  "require": [
+   [
+    "he has"
+   ],
+   [
+    "two cats"
+   ]
+  ]
+ },
+ {
+  "id": "their",
+  "text": "Their going to the store tomorow",
+  "require": [
+   [
+    "they're going",
+    "they are going"
+   ],
+   [
+    "tomorrow"
+   ]
+  ]
+ },
+ {
+  "id": "recieve",
+  "text": "I recieve the letter yesterday",
+  "require": [
+   [
+    "received"
+   ]
+  ],
+  "forbid": [
+   "recieve"
+  ]
+ },
+ {
+  "id": "meeting",
+  "text": "Can you send me the file asap, i need it for meeting.",
+  "require": [
+   [
+    "for the meeting",
+    "for a meeting",
+    "for my meeting",
+    "for our meeting"
+   ]
+  ],
+  "preserve": [
+   "asap"
+  ]
+ },
+ {
+  "id": "wewas",
+  "text": "We was planning to go but it rain heavily.",
+  "require": [
+   [
+    "we were"
+   ],
+   [
+    "it rained",
+    "it was raining"
+   ]
+  ]
+ },
+ {
+  "id": "gym",
+  "text": "Me and him goes to gym on sundays",
+  "require": [
+   [
+    "go to the gym"
+   ]
+  ],
+  "forbid": [
+   "goes"
+  ]
+ },
+ {
+  "id": "finished",
+  "text": "Did you finished your homework?",
+  "require": [
+   [
+    "did you finish"
+   ]
+  ]
+ },
+ {
+  "id": "taller",
+  "text": "She is more taller than her sister.",
+  "require": [
+   [
+    "taller than"
+   ]
+  ],
+  "forbid": [
+   "more taller"
+  ]
+ },
+ {
+  "id": "since",
+  "text": "I has been working here since 5 years.",
+  "require": [
+   [
+    "i have been",
+    "i've been"
+   ],
+   [
+    "for 5 years",
+    "for five years"
+   ]
+  ]
+ },
+ {
+  "id": "yourhelp",
+  "text": "Thanks for you help yesterday!",
+  "require": [
+   [
+    "your help"
+   ]
+  ]
+ },
+ {
+  "id": "its",
+  "text": "Its a beautiful day, isnt it?",
+  "require": [
+   [
+    "it's"
+   ],
+   [
+    "isn't"
+   ]
+  ]
+ },
+ {
+  "id": "info",
+  "text": "The informations you gave was really useful.",
+  "require": [
+   [
+    "information"
+   ]
+  ],
+  "forbid": [
+   "informations"
+  ]
+ },
+ {
+  "id": "arrive",
+  "text": "Could you please let me know when you will be arrive?",
+  "require": [
+   [
+    "when you will arrive",
+    "when you'll arrive",
+    "when you arrive",
+    "when you will be arriving",
+    "when you'll be arriving"
+   ]
+  ],
+  "forbid": [
+   "be arrive"
+  ]
+ },
+ {
+  "id": "agree",
+  "text": "I am agree with your point.",
+  "require": [
+   [
+    "i agree"
+   ]
+  ],
+  "forbid": [
+   "am agree"
+  ]
+ },
+ {
+  "id": "nothing",
+  "text": "He don't know nothing about it.",
+  "require": [
+   [
+    "doesn't know anything",
+    "does not know anything",
+    "knows nothing"
+   ]
+  ]
+ },
+ {
+  "id": "thoughts",
+  "text": "Please find the attached file and let me know you're thoughts.",
+  "require": [
+   [
+    "your thoughts"
+   ]
+  ]
+ },
+ {
+  "id": "many",
+  "text": "There is many reasons for this.",
+  "require": [
+   [
+    "there are many"
+   ]
+  ]
+ },
+ {
+  "id": "hear",
+  "text": "I look forward to hear from you.",
+  "require": [
+   [
+    "to hearing from you"
+   ]
+  ]
+ },
+ {
+  "id": "party",
+  "text": "Peter and Jane is coming to the party tonight.",
+  "require": [
+   [
+    "are coming"
+   ]
+  ],
+  "preserve": [
+   "Peter",
+   "Jane"
+  ]
+ },
+ {
+  "id": "sara",
+  "text": "The meeting have been moved to 3pm on Friday @Sara",
+  "require": [
+   [
+    "has been moved"
+   ]
+  ],
+  "preserve": [
+   "@Sara",
+   "3pm",
+   "Friday"
+  ]
+ },
+ {
+  "id": "url",
+  "text": "Check https://example.com/docs it explain everything",
+  "require": [
+   [
+    "it explains",
+    "which explains",
+    "that explains"
+   ]
+  ],
+  "preserve": [
+   "https://example.com/docs"
+  ]
+ },
+ {
+  "id": "build",
+  "text": "hi team,\nthe build are failing since yesterday.\nplease check",
+  "require": [
+   [
+    "build is failing",
+    "build has been failing",
+    "builds are failing"
+   ]
+  ],
+  "preserve": [
+   "\n"
+  ]
+ },
+ {
+  "id": "c-apples",
+  "text": "She does not like apples.",
+  "clean": true
+ },
+ {
+  "id": "c-thanks",
+  "text": "Thanks, I'll get back to you tomorrow.",
+  "clean": true
+ },
+ {
+  "id": "c-report",
+  "text": "The report is ready for your review.",
+  "clean": true
+ },
+ {
+  "id": "c-monday",
+  "text": "Can we move the call to Monday morning?",
+  "clean": true
+ },
+ {
+  "id": "c-casual",
+  "text": "hey, are you free tonight?",
+  "clean": true
+ },
+ {
+  "id": "c-invoice",
+  "text": "I've attached the invoice for March.",
+  "clean": true
+ },
+ {
+  "id": "c-emoji",
+  "text": "Let me know if you need anything else 😊",
+  "clean": true,
+  "preserve": [
+   "😊"
+  ]
+ },
+ {
+  "id": "c-slang",
+  "text": "lol ok i will call u later btw",
+  "clean": true,
+  "preserve": [
+   "lol",
+   "btw"
+  ]
+ }
+]
